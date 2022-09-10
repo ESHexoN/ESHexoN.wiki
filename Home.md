@@ -1,1 +1,1 @@
-Welcome to the ESHexoN wiki!
+**本文档仅为开发时期过渡使用，最新使用文档请查阅 README 中的链接。**
