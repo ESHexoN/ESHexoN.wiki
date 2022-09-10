@@ -1,2 +1,27 @@
-> 本文档仅为开发时期过渡使用，最新使用文档请查阅 **README** 中的链接。
+## 前言
+
+ESHexoN 后端 API 基本存在于 `/api/` 路径下，分为鉴权 API 和非鉴权 API。鉴权 API 需要**携带 Token 使用**。
+
+## 用户注册 (`/api/reg`)
+
+- 请求地址：`/api/reg`;
+- 请求方法：`POST`;
+- 请求内容：
+
+```JSON
+{
+  "username": "<YOUR USERNAME>",
+  "password": "<PASSWORD IN MD5>"
+}
+```
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "注册成功。"
+}
+```
+
+- 注意事项：用户名必须为 3-15 位数字字母，**目前仅接受一位用户注册**。
 
