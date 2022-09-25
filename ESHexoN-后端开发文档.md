@@ -69,7 +69,7 @@ ESHexoN 后端 API 基本存在于 `/api/` 路径下，分为鉴权 API 和非�
 
 ## 文章列表 (`/api/get_posts_list`)
 
-- 请求地址：`/api/reg`;
+- 请求地址：`/api/get_posts_list`;
 - 请求方法：`POST`;
 - 请求内容：
 
@@ -87,4 +87,110 @@ ESHexoN 后端 API 基本存在于 `/api/` 路径下，分为鉴权 API 和非�
 }
 ```
 
+## 草稿列表 (`/api/get_drafts_list`)
 
+- 请求地址：`/api/get_drafts_list`;
+- 请求方法：`POST`;
+- 请求内容：
+
+```JSON
+{
+  "token": "<YOUR TOKEN>"
+}
+```
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "{\"/\":[]}"
+}
+```
+
+## 上传文章 (`/api/add_posts`)
+
+- 请求地址：`/api/add_posts`;
+- 请求方法：`POST`;
+- 请求内容：
+```JSON
+{
+  "token": "<YOUR TOKEN>",
+  "filename": "<FILENAME>",
+  "content": "<CONTENT>",
+  "b64": "<CONTENT IS B64>"
+}
+```
+
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "上传成功。"
+}
+```
+
+## 上传草稿 (`/api/add_drafts`)
+
+- 请求地址：`/api/add_drafts`;
+- 请求方法：`POST`;
+- 请求内容：
+```JSON
+{
+  "token": "<YOUR TOKEN>",
+  "filename": "<FILENAME>",
+  "content": "<CONTENT>",
+  "b64": "<CONTENT IS B64>"
+}
+```
+
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "上传成功。"
+}
+```
+
+## 删除文章 (`/api/delete_posts`)
+
+- 请求地址：`/api/delete_posts`;
+- 请求方法：`POST`;
+- 请求内容：
+```JSON
+{
+  "token": "<YOUR TOKEN>",
+  "filename": "<FILENAME>"
+}
+```
+
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "删除成功。"
+}
+```
+
+## 删除草稿 (`/api/delete_drafts`)
+
+- 请求地址：`/api/delete_drafts`;
+- 请求方法：`POST`;
+- 请求内容：
+```JSON
+{
+  "token": "<YOUR TOKEN>",
+  "filename": "<FILENAME>"
+}
+```
+
+- 返回示例：
+
+```JSON
+{
+  "statusCode": 200,
+  "statusInfo": "删除成功。"
+}
+```
